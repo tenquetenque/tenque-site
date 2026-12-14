@@ -20,16 +20,6 @@ const products = [
 うねる想像の世界！生き物になった鑑賞！盛り上がりも最高潮！
 た★スケール！きみは山のような鑑賞記録の中から、天★Queの惜しみない努力に揉まれて生まれた！鑑賞産地直送品だ！`
   },
-  {
-    id: 2,
-    code: "TQ-002",
-    title: "天★Que新聞",
-    price: 500,
-    image: "/images/tenkyupaper1.jpeg",
-    hot: false,
-    category: "新聞",
-    description: "天★Queの活動をまとめたこちらの新聞はローソンまたはセブンイレブンのネットプリントで印刷できます。期限がございますが随時更新予定！"
-  }
 ];
 
 export default products;

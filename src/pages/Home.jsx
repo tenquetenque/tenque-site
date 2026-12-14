@@ -10,7 +10,7 @@ import CharacterUI from "../components/CharacterUI";
 import { useState, useRef, useEffect } from "react";
 import Hiroba from "../components/Hiroba";
 import "./Home.css";
-import { db } from "../firebase";
+import { db } from "../firebase/firebase";
 import products from "../data/products";
 
 
@@ -144,9 +144,9 @@ const resetLogoutTimer = () => {
     <div className="home">
 
       {/* タイトル */}
-     <section className="hero">
-  <h1>天★Que</h1>
-  <p>鑑賞体験を鑑賞するアートユニット</p>
+    <section className="hero">
+
+  <p>天★Queの広場にようこそお越しくださいました</p>
 </section>
 
 

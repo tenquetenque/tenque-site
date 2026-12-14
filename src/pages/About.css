@@ -1,0 +1,131 @@
+
+/* ページ全体 */
+.about-page {
+  min-height: 100vh;
+  padding: 130px 8% 80px;
+  box-sizing: border-box;
+  background: #f8f6e9;
+  color: #55509b;
+}
+
+/* メインビジュアル */
+.about-hero {
+  padding: 40px 0 100px;
+  border-bottom: 1px solid #55509b;
+}
+
+.about-eyebrow,
+.about-number {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+}
+
+.about-hero h1 {
+  margin: 30px 0 12px;
+  font-size: clamp(38px, 7vw, 76px);
+  line-height: 1.1;
+}
+
+.about-hero h2 {
+  margin: 0;
+  font-size: clamp(30px, 5vw, 58px);
+  line-height: 1.2;
+}
+
+.about-lead {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 10px 14px;
+  background: #f1d64a;
+  color: #45417f;
+}
+
+/* 各セクション */
+.about-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 75px 0;
+  border-bottom: 1px solid rgba(85, 80, 155, 0.4);
+}
+
+.about-section h2 {
+  margin: 18px 0 28px;
+  font-size: clamp(28px, 4vw, 42px);
+}
+
+.about-section p {
+  font-size: 16px;
+  line-height: 2;
+}
+
+/* コンセプト部分 */
+.about-highlight {
+  max-width: none;
+  margin: 0 -8.7%;
+  padding: 75px 8.7%;
+  background: #e9e5f6;
+}
+
+/* プロジェクト紹介 */
+.about-project {
+  padding: 22px 0;
+  border-top: 1px solid rgba(85, 80, 155, 0.35);
+}
+
+.about-project span {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+
+.about-project h3 {
+  margin: 8px 0;
+  font-size: 23px;
+}
+
+.about-project p {
+  margin-bottom: 0;
+}
+
+/* 最後のメッセージ */
+.about-ending {
+  margin-top: 70px;
+  padding: 50px 30px;
+  background: #f1d64a;
+  color: #45417f;
+}
+
+.about-ending h2 {
+  font-size: clamp(25px, 4vw, 42px);
+}
+
+.about-ending p {
+  line-height: 1.9;
+}
+
+/* スマートフォン */
+@media (max-width: 767px) {
+  .about-page {
+    padding: 100px 6% 50px;
+  }
+
+  .about-hero {
+    padding: 30px 0 60px;
+  }
+
+  .about-section {
+    padding: 50px 0;
+  }
+
+  .about-highlight {
+    margin: 0 -6.8%;
+    padding: 50px 6.8%;
+  }
+
+  .about-section p {
+    font-size: 14px;
+  }
+
+  .about-ending {
+    padding: 32px 20px;
+  }
+}

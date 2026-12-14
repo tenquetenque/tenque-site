@@ -12,12 +12,12 @@
 
 /* タイトル */
 .hero {
-  background: linear-gradient(135deg, #4b3cff, #eaff00);
-  padding: 40px;
-  border-radius: 20px;
+  background: none;
+  padding: 40px 20px;
+  margin-top: 80px;
   margin-bottom: 30px;
+  text-align: center;
 }
-
 /* 👇広場（ここが超重要） */
 .hiroba {
   z-index: 1;
@@ -270,5 +270,12 @@ body {
   color: white;
   font-family: sans-serif;
 }
-
+.hero p {
+  font-size: 44px;
+  font-weight: 700;
+  margin: 0;
+  text-align: center;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
 
